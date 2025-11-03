@@ -1,10 +1,15 @@
+
+
 from fastapi import FastAPI
-from dotenv import load_dotenv
-import os
+from pydantic import BaseModel
 
-load_dotenv()  # loads environment variables from .env file
+app = FastAPI()
 
-app = FastAPI(title="Sports Events API")  # <-- this is the key part!
+@app.get("/")
+def root():
+    return {"message": "Welcome to the Sports Events API!"}
+
+
 
 events_db = []  # temporary in-memory storage
 
