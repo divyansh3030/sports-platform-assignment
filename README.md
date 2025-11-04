@@ -35,3 +35,8 @@ All CRUD endpoints were tested successfully using FastAPI Swagger UI:
 | /events/{id} | GET | 200 | Event retrieved |
 | /events/{id} | PUT | 200 | Event updated |
 | /events/{id} | DELETE | 204 | Event deleted successfully |
+
+
+## 🎥 Demo Video
+Watch the full working demo on Google Drive:
+https://drive.google.com/file/d/1aAnNcecq4qCzaSlxfi14LDADijkPZhSL/view?usp=sharing
